@@ -77,3 +77,19 @@
  .flow-note{font-size:10px!important}
 }
 @media(hover:none){.product-card:hover{transform:none;box-shadow:0 14px 40px rgba(17,38,61,.045)}}
+
+
+/* Newsbereich */
+.news-preview{background:#f3f5f7}
+.news-feature{display:grid;grid-template-columns:78px 1fr 42px;gap:24px;align-items:start;padding:32px;background:#fff;border:1px solid #e6ebf0;border-radius:17px;transition:transform .2s ease,box-shadow .2s ease}
+.news-feature:hover{transform:translateY(-3px);box-shadow:0 18px 42px #12263d12}
+.news-date{display:flex;align-items:center;gap:8px;color:var(--navy)}
+.news-date span{font-size:35px;font-weight:800;letter-spacing:-2px;line-height:1}
+.news-date small{font-size:9px;line-height:1.35;letter-spacing:1px;font-weight:800;color:#8794a3}
+.news-category{font-size:9px;letter-spacing:1.4px;font-weight:800;color:#c16b38}
+.news-feature h3{font-size:clamp(21px,2.7vw,31px);letter-spacing:-1px;line-height:1.2;margin:13px 0}
+.news-feature-copy>p{font-size:13px;line-height:1.75;color:#718093;max-width:650px;margin:0}
+.news-read{display:inline-flex;gap:12px;align-items:center;margin-top:22px;font-size:11px;font-weight:800;color:var(--navy)}
+.news-read b{color:var(--orange);font-size:16px}
+.news-arrow{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#f5e9e1;color:var(--orange);font-size:18px}
+@media(max-width:600px){.news-feature{grid-template-columns:1fr 34px;gap:12px;padding:23px}.news-date{grid-column:1/-1}.news-date span{font-size:28px}.news-feature h3{font-size:22px}.news-arrow{grid-column:2;grid-row:2}}
