@@ -201,3 +201,5 @@
 .wordmark-express{font-size:28px;font-weight:800;letter-spacing:-1.5px;color:#0a1b31}
 .wordmark-express span{display:block;color:#e87936;font-size:15px;letter-spacing:3px;margin-top:1px}
 @media(max-width:600px){.wordmark-fin{width:88px;height:88px;font-size:36px;border-radius:22px}.wordmark-express{font-size:25px}}
+
+.contact-support-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}.contact-support-links .button{margin-top:0;align-self:flex-start}@media(max-width:600px){.contact-support-links{align-items:flex-start;flex-direction:column}}
