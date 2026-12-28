@@ -203,3 +203,37 @@
 @media(max-width:600px){.wordmark-fin{width:88px;height:88px;font-size:36px;border-radius:22px}.wordmark-express{font-size:25px}}
 
 .contact-support-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}.contact-support-links .button{margin-top:0;align-self:flex-start}@media(max-width:600px){.contact-support-links{align-items:flex-start;flex-direction:column}}
+
+
+/* Feinschliff: Navigation, Produktübersicht und klare Interaktionen */
+@media(max-width:1100px){
+  .navigation{gap:15px;font-size:11px}
+  .navigation .nav-contact{padding:10px 13px}
+}
+@media(max-width:980px){
+  .site-header{height:74px;padding:0 24px}
+  .menu-toggle{display:block}
+  .navigation{display:none;position:absolute;top:73px;left:0;right:0;background:rgba(255,255,255,.98);padding:14px 24px 22px;box-shadow:0 18px 30px #0a1a2c18;flex-direction:column;align-items:stretch;gap:0}
+  .navigation.open{display:flex}
+  .navigation a{padding:13px 4px;border-bottom:1px solid #edf0f3;font-size:13px}
+  .navigation .nav-contact{margin-top:12px;text-align:center;border:0}
+}
+.hero-visual .visual-caption{font-weight:700;letter-spacing:1.5px}
+.product-grid{align-items:stretch}
+.product-card{border:1px solid rgba(17,38,61,.045)}
+.product-topline .status-label{max-width:175px;line-height:1.5}
+.product-card .product-lead{max-width:460px}
+.product-card .feature-list{margin-top:12px}
+.product-card .button{width:max-content;max-width:100%}
+.timeline-content{transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.timeline-entry:hover .timeline-content{transform:translateX(3px);border-color:#d6dfe7;box-shadow:0 10px 26px #12263d0a}
+.timeline-entry-planned:hover .timeline-content,.timeline-entry-future:hover .timeline-content{border-color:#e7c7b1}
+.section-heading>p{max-width:360px}
+.news-feature,.news-list-card{box-shadow:0 8px 26px rgba(17,38,61,.025)}
+.button:focus-visible,.navigation a:focus-visible,.text-link:focus-visible{outline:3px solid #f3a06d;outline-offset:3px}
+@media(max-width:600px){
+  .site-header{padding:0 20px}
+  .product-topline .status-label{max-width:145px}
+  .product-card .button{width:100%}
+  .timeline-entry:hover .timeline-content{transform:none}
+}
